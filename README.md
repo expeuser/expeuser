@@ -1,3 +1,20 @@
+<div align="center">
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDgyZnpndG1qbjhjaTJpZmF3bnIwazJ4bWx2a3k4bmgxZ2YwbWp2dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JPfZ7lXNECPkXaAkF2/giphy.gif" width="100%" alt="The Social Network" />
+
+# Hi 👋 My name is Ilya!
+
+**C++ Developer | Reverse Engineer**
+
+<hr style="background-color: #ffffff; height: 2px; border: none;" />
+
+</div>
+
+### 🚀 About Me
+
+* 🎓 Coding since I was **13 years old** (started with Python, now writing **C++**)
+* 🔬 Reverse engineering: memory readers, JVM/JIT introspection, runtime resolvers
+* 📍 Based in **Moscow**
 * 🏎️ Passionate about **motorsports** and **BeamNG.drive**
 
 ---
